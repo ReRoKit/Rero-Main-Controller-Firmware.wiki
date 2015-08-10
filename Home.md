@@ -1,0 +1,8 @@
+This is the open source firmware for the rero main controller. For advance user who prefers to program the rero in C language, API in this open source firmware can be used.
+
+This firmware is written in C language and must be compiled with XC32 Compiler from Microchip Technology. It's also recommended to develop the firmware in MPLAB X IDE. The IDE and compiler can be downloaded from the following link:
+* MPLAB X IDE - http://www.microchip.com/pagehandler/en-us/family/mplabx/
+* XC32 C Compiler - http://www.microchip.com/pagehandler/en_us/devtools/mplabxc/
+
+This firmware is tested and compiled with MPLAB X IDE v3.05 and XC32 v1.34. Newer version might have some problems.
+Please contact support@cytron.com.my if there is any issue.
