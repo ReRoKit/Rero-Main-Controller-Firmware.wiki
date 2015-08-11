@@ -10,3 +10,16 @@ Software needed:
 * MPLAB X IDE - http://www.microchip.com/pagehandler/en-us/family/mplabx/
 * XC32 C Compiler - http://www.microchip.com/pagehandler/en_us/devtools/mplabxc/
 * rero Firmware Updater - http://rero.com.my/downloads
+
+### API for Main Controller:
+
+* [LED Control](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/2.-API:-Main-Controller#led-control)
+* [vTaskDelay](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/2.-API:-Main-Controller#function-vtaskdelay)
+
+### Common API for G15 and Sensor:
+
+* [eEMPing](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/4.-API:-External-Module-Common-Function#function-eemping)
+* [eEMGetModel](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/4.-API:-External-Module-Common-Function#function-eemgetmodel)
+* [eEMSetId](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/4.-API:-External-Module-Common-Function#function-eemsetid)
+* [eEMSetAction](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/4.-API:-External-Module-Common-Function#function-eemsetaction)
+* [eEMFactoryReset](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/4.-API:-External-Module-Common-Function#function-eemfactoryreset)
