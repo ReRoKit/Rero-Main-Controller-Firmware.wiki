@@ -37,3 +37,26 @@ Software needed:
 * [eG15SetAngleLimit](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/5.-API:-G15-Function#function-eg15setanglelimit)
 * [eG15SetTorqueLimit](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/5.-API:-G15-Function#function-eg15settorquelimit)
 * [eG15ResetRegister](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/5.-API:-G15-Function#function-eg15resetregister)
+
+### API for Sensor:
+
+* [eSensorSetLed](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/6.-API:-Sensor-Function#function-esensorsetled)
+* [eHeadSetLed](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/6.-API:-Sensor-Function#function-eheadsetled)
+* [eHeadSetRed](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/6.-API:-Sensor-Function#function-eheadsetred)
+* [eHeadSetGreen](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/6.-API:-Sensor-Function#function-eheadsetgreen)
+* [eHeadSetBlue](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/6.-API:-Sensor-Function#function-eheadsetblue)
+* [eHeadGetIrValue](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/6.-API:-Sensor-Function#function-eheadgetirvalue)
+* [eHeadGetMicValue](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/6.-API:-Sensor-Function#function-eheadgetmicvalue)
+* [eInfraredSensorGetValue](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/6.-API:-Sensor-Function#function-einfraredsensorgetvalue)
+* [eUltrasonicSensorGetValue](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/6.-API:-Sensor-Function#function-eultrasonicsensorgetvalue)
+* [eTactileSensorGetValue](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/6.-API:-Sensor-Function#function-etactilesensorgetvalue)
+* [eLineSensorGetAnalog](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/6.-API:-Sensor-Function#function-elinesensorgetanalog)
+* [eLineSensorGetDigital](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/6.-API:-Sensor-Function#function-elinesensorgetdigital)
+* [eLineSensorGetDarkLight](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/6.-API:-Sensor-Function#function-elinesensorgetdarklight)
+* [eLineSensorSetDarkLight](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/6.-API:-Sensor-Function#function-elinesensorsetdarklight)
+* [eLineSensorSetAutoCal](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/6.-API:-Sensor-Function#function-elinesensorsetautocal)
+* [eColourSensorGetRgb](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/6.-API:-Sensor-Function#function-ecoloursensorgetrgb)
+* [eColourSensorGetBrightness](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/6.-API:-Sensor-Function#function-ecoloursensorgetbrightness)
+* [eColourSensorGetAmbient](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/6.-API:-Sensor-Function#function-ecoloursensorgetambient)
+* [eColourSensorGetColour](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/6.-API:-Sensor-Function#function-ecoloursensorgetcolour)
+
