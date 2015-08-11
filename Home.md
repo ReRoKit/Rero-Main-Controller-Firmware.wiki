@@ -23,3 +23,17 @@ Software needed:
 * [eEMSetId](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/4.-API:-External-Module-Common-Function#function-eemsetid)
 * [eEMSetAction](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/4.-API:-External-Module-Common-Function#function-eemsetaction)
 * [eEMFactoryReset](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/4.-API:-External-Module-Common-Function#function-eemfactoryreset)
+
+### API for G15 Servo Motor:
+
+* [eG15GetPosition](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/5.-API:-G15-Function#function-eg15getposition)
+* [eG15SetPosition](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/5.-API:-G15-Function#function-eg15setposition)
+* [eG15SetSpeed](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/5.-API:-G15-Function#function-eg15setspeed)
+* [eG15SetPositionSpeed](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/5.-API:-G15-Function#function-eg15setpositionspeed)
+* [eG15SetLed](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/5.-API:-G15-Function#function-eg15setled)
+* [eG15SetTorque](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/5.-API:-G15-Function#function-eg15settorque)
+* [eG15SetTorqueLed](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/5.-API:-G15-Function#function-eg15settorqueled)
+* [eG15GetAngleLimit](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/5.-API:-G15-Function#function-eg15getanglelimit)
+* [eG15SetAngleLimit](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/5.-API:-G15-Function#function-eg15setanglelimit)
+* [eG15SetTorqueLimit](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/5.-API:-G15-Function#function-eg15settorquelimit)
+* [eG15ResetRegister](https://github.com/ReRoKit/Rero-Main-Controller-Firmware/wiki/5.-API:-G15-Function#function-eg15resetregister)
