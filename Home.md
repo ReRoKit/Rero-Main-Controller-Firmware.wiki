@@ -9,7 +9,7 @@ Please contact support@cytron.com.my if there is any issue.
 Software needed:
 * MPLAB X IDE - http://www.microchip.com/pagehandler/en-us/family/mplabx/
 * XC32 C Compiler v1.34 - http://ww1.microchip.com/downloads/en/DeviceDoc/xc32-v1.34-full-install-windows-installer.exe
-* rero Software - http://rero.io/downloads
+* rero Software - http://rero.io/download
 
 ### API for Main Controller:
 
