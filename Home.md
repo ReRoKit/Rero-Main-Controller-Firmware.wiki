@@ -4,7 +4,7 @@ This firmware is written in C language and must be compiled with XC32 Compiler f
 
 To upload the firmware to the rero main controller, please use the rero Firmware Updater.
 
-Please contact support@cytron.com.my if there is any issue.
+Please contact support@rero.io if there is any issue.
 
 Software needed:
 * MPLAB X IDE - http://www.microchip.com/pagehandler/en-us/family/mplabx/
